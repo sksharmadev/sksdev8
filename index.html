@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+    <title>Ultimate AI Age Calculator</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="https://html2canvas.hertzen.com/dist/html2canvas.min.js"></script>
+</head>
+
+<body>
+
+<div class="bg">
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+
+<div class="wrapper">
+
+<div class="container" id="capture">
+
+    <div class="header">
+
+        <div class="logo">
+            🎂 AI Age Calculator
+        </div>
+
+        <button class="theme-btn" onclick="toggleTheme()">
+            🌙 Theme
+        </button>
+
+    </div>
+
+    <div class="input-box">
+
+        <input type="date" id="dob">
+
+    </div>
+
+    <button class="calc-btn" onclick="calculateAge()">
+        Calculate Your Age
+    </button>
+
+    <div class="result">
+
+        <div class="cards" id="cards"></div>
+
+        <div class="extra" id="extra"></div>
+
+        <div class="progress-section">
+
+            <h3>📊 Life Progress</h3>
+
+            <div class="progress-bar">
+
+                <div class="progress" id="progress"></div>
+
+            </div>
+
+        </div>
+
+        <div class="actions">
+
+            <button class="action-btn download" onclick="downloadCard()">
+                📥 Download
+            </button>
+
+            <button class="action-btn voice" onclick="speakAge()">
+                🔊 Speak
+            </button>
+
+        </div>
+
+    </div>
+
+    <div class="footer">
+        Ultimate Premium 3D Glassmorphism UI ✨
+    </div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
